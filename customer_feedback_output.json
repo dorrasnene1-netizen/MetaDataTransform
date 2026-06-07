@@ -1,0 +1,38 @@
+[
+    {
+        "customer_name": "Sarah",
+        "product_name": "SmartFit Watch",
+        "sentiment": "negative",
+        "main_issue": "Battery life",
+        "urgency_level": "high",
+        "keywords": [
+            "battery",
+            "SmartFit Watch",
+            "work"
+        ]
+    },
+    {
+        "customer_name": "John",
+        "product_name": "CloudBox Pro",
+        "sentiment": "neutral",
+        "main_issue": "slow upload speed",
+        "urgency_level": "low",
+        "keywords": [
+            "upload speed",
+            "CloudBox Pro"
+        ]
+    },
+    {
+        "customer_name": "Maria",
+        "product_name": "EcoClean Vacuum",
+        "sentiment": "positive",
+        "main_issue": "None",
+        "urgency_level": "low",
+        "keywords": [
+            "EcoClean Vacuum",
+            "happy",
+            "quiet",
+            "time-saving"
+        ]
+    }
+]

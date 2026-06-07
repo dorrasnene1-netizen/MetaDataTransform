@@ -1,0 +1,4 @@
+customer_name,product_name,sentiment,main_issue,urgency_level,keywords
+Sarah,SmartFit Watch,negative,Battery life,high,"['battery', 'SmartFit Watch', 'work']"
+John,CloudBox Pro,neutral,slow upload speed,low,"['upload speed', 'CloudBox Pro']"
+Maria,EcoClean Vacuum,positive,None,low,"['EcoClean Vacuum', 'happy', 'quiet', 'time-saving']"
